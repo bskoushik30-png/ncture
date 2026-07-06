@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "action": "Procurement request approved",
+    "owner": "Aditi Sharma",
+    "department": "Finance",
+    "status": "Approved",
+    "timestamp": "2026-07-04T09:10:00Z"
+  },
+  {
+    "id": 2,
+    "action": "Vendor due diligence pending",
+    "owner": "Raj Mehta",
+    "department": "Operations",
+    "status": "Pending",
+    "timestamp": "2026-07-04T08:25:00Z"
+  },
+  {
+    "id": 3,
+    "action": "Risk exception rejected",
+    "owner": "Neha Kapoor",
+    "department": "IT",
+    "status": "Rejected",
+    "timestamp": "2026-07-04T07:05:00Z"
+  },
+  {
+    "id": 4,
+    "action": "Compliance review completed",
+    "owner": "Irfan Khan",
+    "department": "Legal",
+    "status": "Approved",
+    "timestamp": "2026-07-04T06:45:00Z"
+  }
+]

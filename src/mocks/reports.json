@@ -1,0 +1,34 @@
+[
+  {
+    "id": "REP-4001",
+    "type": "Procurement Report",
+    "title": "Monthly procurement spend",
+    "department": "Finance",
+    "updatedAt": "2026-07-03T10:00:00Z",
+    "format": "PDF"
+  },
+  {
+    "id": "REP-4002",
+    "type": "Vendor Report",
+    "title": "Vendor performance summary",
+    "department": "Operations",
+    "updatedAt": "2026-07-02T15:30:00Z",
+    "format": "XLSX"
+  },
+  {
+    "id": "REP-4003",
+    "type": "Risk Report",
+    "title": "Open risk heat map",
+    "department": "Risk",
+    "updatedAt": "2026-07-02T09:20:00Z",
+    "format": "PDF"
+  },
+  {
+    "id": "REP-4004",
+    "type": "Compliance Report",
+    "title": "Policy adherence scorecard",
+    "department": "Compliance",
+    "updatedAt": "2026-07-01T18:45:00Z",
+    "format": "CSV"
+  }
+]

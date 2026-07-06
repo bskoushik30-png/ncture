@@ -1,0 +1,44 @@
+﻿[
+  {
+    "id": 1,
+    "name": "Aditi Sharma",
+    "email": "admin@egrcp.com",
+    "role": "Super Admin",
+    "password": "Admin@1234"
+  },
+  {
+    "id": 2,
+    "name": "Raj Mehta",
+    "email": "manager@egrcp.com",
+    "role": "Operations Manager",
+    "password": "Manager@1234"
+  },
+  {
+    "id": 3,
+    "name": "Neha Kapoor",
+    "email": "risk@egrcp.com",
+    "role": "Risk Manager",
+    "password": "Risk@1234"
+  },
+  {
+    "id": 4,
+    "name": "Vikram Iyer",
+    "email": "compliance@egrcp.com",
+    "role": "Compliance Officer",
+    "password": "Compliance@1234"
+  },
+  {
+    "id": 5,
+    "name": "Sarah Johnson",
+    "email": "auditor@egrcp.com",
+    "role": "Auditor",
+    "password": "Auditor@1234"
+  },
+  {
+    "id": 6,
+    "name": "Emily Carter",
+    "email": "employee@egrcp.com",
+    "role": "Employee",
+    "password": "Employee@1234"
+  }
+]

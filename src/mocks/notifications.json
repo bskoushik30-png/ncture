@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "New vendor request submitted",
+    "message": "Operations uploaded a new supplier onboarding request.",
+    "time": "5 min ago",
+    "read": false,
+    "severity": "info"
+  },
+  {
+    "id": 2,
+    "title": "Compliance issue flagged",
+    "message": "A policy review is pending approval from the Legal team.",
+    "time": "18 min ago",
+    "read": false,
+    "severity": "warning"
+  },
+  {
+    "id": 3,
+    "title": "Audit task completed",
+    "message": "Quarterly audit evidence package has been uploaded.",
+    "time": "1 hr ago",
+    "read": true,
+    "severity": "success"
+  }
+]

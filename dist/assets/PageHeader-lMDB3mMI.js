@@ -1,0 +1,1 @@
+import{j as r,S as e,T as n}from"./mui-Cc-lNO8i.js";function t({title:s,subtitle:a}){return r.jsxs(e,{spacing:1,children:[r.jsx(n,{variant:"h4",children:s}),a?r.jsx(n,{variant:"body1",color:"text.secondary",children:a}):null]})}export{t as P};

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "PR-1001",
+    "title": "Enterprise Laptop Refresh",
+    "requester": "Aditi Sharma",
+    "department": "IT",
+    "vendor": "Nexa Hardware",
+    "amount": 184500,
+    "currency": "USD",
+    "status": "Approved",
+    "priority": "High",
+    "submittedAt": "2026-06-28T10:15:00Z",
+    "dueDate": "2026-07-08",
+    "approvalHistory": [
+      { "step": "Manager Review", "approver": "Raj Mehta", "status": "Approved", "date": "2026-06-28T13:25:00Z", "note": "Meets policy." },
+      { "step": "Finance Review", "approver": "Meera Iyer", "status": "Approved", "date": "2026-06-29T09:20:00Z", "note": "Budget available." },
+      { "step": "Final Approval", "approver": "Aditi Sharma", "status": "Approved", "date": "2026-06-29T11:05:00Z", "note": "Approved for procurement." }
+    ],
+    "comments": [
+      { "author": "Raj Mehta", "message": "Validated hardware spec against standard build.", "date": "2026-06-28T13:20:00Z" },
+      { "author": "Meera Iyer", "message": "Procurement aligned with FY26 refresh budget.", "date": "2026-06-29T09:18:00Z" }
+    ],
+    "attachments": [
+      { "name": "spec-sheet.pdf", "size": "2.4 MB" },
+      { "name": "budget-approval.xlsx", "size": "812 KB" }
+    ],
+    "auditLog": [
+      { "event": "Created", "actor": "Aditi Sharma", "date": "2026-06-28T10:15:00Z" },
+      { "event": "Approved", "actor": "Raj Mehta", "date": "2026-06-28T13:25:00Z" },
+      { "event": "Approved", "actor": "Meera Iyer", "date": "2026-06-29T09:20:00Z" }
+    ]
+  },
+  {
+    "id": "PR-1002",
+    "title": "Cloud Security Services",
+    "requester": "Sanjay Patel",
+    "department": "Security",
+    "vendor": "ShieldCloud",
+    "amount": 312000,
+    "currency": "USD",
+    "status": "Pending",
+    "priority": "High",
+    "submittedAt": "2026-07-01T08:45:00Z",
+    "dueDate": "2026-07-12",
+    "approvalHistory": [
+      { "step": "Manager Review", "approver": "Neha Kapoor", "status": "Approved", "date": "2026-07-01T12:05:00Z", "note": "Needs executive review." },
+      { "step": "Finance Review", "approver": "Open", "status": "Pending", "date": null, "note": "Awaiting budget confirmation." }
+    ],
+    "comments": [
+      { "author": "Sanjay Patel", "message": "Request includes 24x7 SOC monitoring and incident response support.", "date": "2026-07-01T08:50:00Z" }
+    ],
+    "attachments": [
+      { "name": "statement-of-work.pdf", "size": "1.1 MB" }
+    ],
+    "auditLog": [
+      { "event": "Created", "actor": "Sanjay Patel", "date": "2026-07-01T08:45:00Z" },
+      { "event": "Manager Approved", "actor": "Neha Kapoor", "date": "2026-07-01T12:05:00Z" }
+    ]
+  },
+  {
+    "id": "PR-1003",
+    "title": "Office Furniture Renewal",
+    "requester": "Priya Menon",
+    "department": "Facilities",
+    "vendor": "UrbanWorks",
+    "amount": 88000,
+    "currency": "USD",
+    "status": "Rejected",
+    "priority": "Medium",
+    "submittedAt": "2026-06-30T14:35:00Z",
+    "dueDate": "2026-07-04",
+    "approvalHistory": [
+      { "step": "Manager Review", "approver": "Raj Mehta", "status": "Rejected", "date": "2026-06-30T17:10:00Z", "note": "Duplicate request identified." }
+    ],
+    "comments": [
+      { "author": "Raj Mehta", "message": "This item overlaps with approved FY26 office fit-out scope.", "date": "2026-06-30T17:10:00Z" }
+    ],
+    "attachments": [
+      { "name": "quote.pdf", "size": "688 KB" }
+    ],
+    "auditLog": [
+      { "event": "Created", "actor": "Priya Menon", "date": "2026-06-30T14:35:00Z" },
+      { "event": "Rejected", "actor": "Raj Mehta", "date": "2026-06-30T17:10:00Z" }
+    ]
+  },
+  {
+    "id": "PR-1004",
+    "title": "External Legal Advisory",
+    "requester": "Harsh Vora",
+    "department": "Legal",
+    "vendor": "LexBridge",
+    "amount": 146000,
+    "currency": "USD",
+    "status": "Approved",
+    "priority": "Low",
+    "submittedAt": "2026-06-26T11:20:00Z",
+    "dueDate": "2026-07-02",
+    "approvalHistory": [
+      { "step": "Manager Review", "approver": "Ananya Rao", "status": "Approved", "date": "2026-06-26T15:20:00Z", "note": "Aligned with legal panel." },
+      { "step": "Finance Review", "approver": "Meera Iyer", "status": "Approved", "date": "2026-06-27T08:55:00Z", "note": "Approved within reserve." }
+    ],
+    "comments": [],
+    "attachments": [
+      { "name": "engagement-letter.docx", "size": "220 KB" }
+    ],
+    "auditLog": [
+      { "event": "Created", "actor": "Harsh Vora", "date": "2026-06-26T11:20:00Z" },
+      { "event": "Approved", "actor": "Ananya Rao", "date": "2026-06-26T15:20:00Z" },
+      { "event": "Approved", "actor": "Meera Iyer", "date": "2026-06-27T08:55:00Z" }
+    ]
+  },
+  {
+    "id": "PR-1005",
+    "title": "Marketing Analytics Platform",
+    "requester": "Ritu Sharma",
+    "department": "Marketing",
+    "vendor": "InsightPulse",
+    "amount": 109500,
+    "currency": "USD",
+    "status": "Pending",
+    "priority": "Medium",
+    "submittedAt": "2026-07-02T09:10:00Z",
+    "dueDate": "2026-07-14",
+    "approvalHistory": [
+      { "step": "Manager Review", "approver": "Karan Singh", "status": "Approved", "date": "2026-07-02T11:55:00Z", "note": "Requires legal review." }
+    ],
+    "comments": [
+      { "author": "Ritu Sharma", "message": "Request adds attribution and media mix analytics for Q3 campaigns.", "date": "2026-07-02T09:15:00Z" }
+    ],
+    "attachments": [
+      { "name": "vendor-proposal.pdf", "size": "1.9 MB" }
+    ],
+    "auditLog": [
+      { "event": "Created", "actor": "Ritu Sharma", "date": "2026-07-02T09:10:00Z" },
+      { "event": "Manager Approved", "actor": "Karan Singh", "date": "2026-07-02T11:55:00Z" }
+    ]
+  }
+]

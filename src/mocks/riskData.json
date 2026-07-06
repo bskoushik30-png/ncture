@@ -1,0 +1,34 @@
+{
+  "dashboard": {
+    "highRiskCount": 11,
+    "openIncidents": 4,
+    "controlsAtRisk": 7,
+    "averageRiskScore": 38,
+    "riskTrend": [
+      { "month": "Jan", "score": 42 },
+      { "month": "Feb", "score": 40 },
+      { "month": "Mar", "score": 39 },
+      { "month": "Apr", "score": 37 },
+      { "month": "May", "score": 35 },
+      { "month": "Jun", "score": 34 }
+    ]
+  },
+  "matrix": [
+    { "impact": "Critical", "likelihood": "High", "label": "Third-party data exposure" },
+    { "impact": "High", "likelihood": "Medium", "label": "Contract non-compliance" },
+    { "impact": "Medium", "likelihood": "Low", "label": "Minor SLA slippage" }
+  ],
+  "heatMap": [
+    { "label": "Security", "critical": 2, "high": 4, "medium": 1, "low": 0 },
+    { "label": "Operations", "critical": 1, "high": 2, "medium": 2, "low": 1 },
+    { "label": "Finance", "critical": 0, "high": 1, "medium": 2, "low": 3 },
+    { "label": "Compliance", "critical": 1, "high": 3, "medium": 2, "low": 1 }
+  ],
+  "items": [
+    { "id": "R-3001", "title": "Third-party data exposure", "owner": "Security", "severity": "Critical", "status": "Open", "score": 92 },
+    { "id": "R-3002", "title": "Delayed vendor renewals", "owner": "Procurement", "severity": "High", "status": "Open", "score": 74 },
+    { "id": "R-3003", "title": "Policy document drift", "owner": "Compliance", "severity": "Medium", "status": "Mitigating", "score": 48 },
+    { "id": "R-3004", "title": "Backup validation gaps", "owner": "IT", "severity": "High", "status": "Open", "score": 69 },
+    { "id": "R-3005", "title": "Duplicate approval routing", "owner": "Operations", "severity": "Low", "status": "Accepted", "score": 22 }
+  ]
+}

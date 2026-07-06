@@ -1,0 +1,62 @@
+{
+  "kpis": [
+    { "label": "Total Requests", "value": 482, "delta": "+12.4%", "trend": "up", "tone": "primary" },
+    { "label": "Pending", "value": 64, "delta": "+4.1%", "trend": "up", "tone": "warning" },
+    { "label": "Approved", "value": 286, "delta": "+9.7%", "trend": "up", "tone": "success" },
+    { "label": "Rejected", "value": 19, "delta": "-1.8%", "trend": "down", "tone": "error" },
+    { "label": "Vendors", "value": 127, "delta": "+3.2%", "trend": "up", "tone": "secondary" },
+    { "label": "Open Risks", "value": 11, "delta": "-2.9%", "trend": "down", "tone": "warning" },
+    { "label": "Compliance Issues", "value": 7, "delta": "-5.4%", "trend": "down", "tone": "error" },
+    { "label": "Audits", "value": 18, "delta": "+1.6%", "trend": "up", "tone": "primary" }
+  ],
+  "monthlyProcurementTrend": [
+    { "month": "Jan", "requests": 38, "approved": 28, "pending": 8, "rejected": 2 },
+    { "month": "Feb", "requests": 44, "approved": 31, "pending": 10, "rejected": 3 },
+    { "month": "Mar", "requests": 49, "approved": 35, "pending": 11, "rejected": 3 },
+    { "month": "Apr", "requests": 57, "approved": 43, "pending": 9, "rejected": 5 },
+    { "month": "May", "requests": 63, "approved": 46, "pending": 12, "rejected": 5 },
+    { "month": "Jun", "requests": 71, "approved": 54, "pending": 10, "rejected": 7 }
+  ],
+  "departmentSpending": [
+    { "department": "IT", "value": 28 },
+    { "department": "Finance", "value": 18 },
+    { "department": "Operations", "value": 24 },
+    { "department": "HR", "value": 11 },
+    { "department": "Legal", "value": 9 },
+    { "department": "Facilities", "value": 10 }
+  ],
+  "riskDistribution": [
+    { "name": "Low", "value": 54 },
+    { "name": "Medium", "value": 29 },
+    { "name": "High", "value": 17 }
+  ],
+  "complianceTrend": [
+    { "month": "Jan", "score": 86 },
+    { "month": "Feb", "score": 88 },
+    { "month": "Mar", "score": 90 },
+    { "month": "Apr", "score": 92 },
+    { "month": "May", "score": 94 },
+    { "month": "Jun", "score": 95 }
+  ],
+  "recentActivities": [
+    { "id": 1, "title": "Supplier onboarding approved", "detail": "Facilities team reviewed contract package and approved new supplier", "status": "approved", "time": "10 min ago" },
+    { "id": 2, "title": "Policy exception flagged", "detail": "Finance request requires secondary validation due to threshold breach", "status": "pending", "time": "42 min ago" },
+    { "id": 3, "title": "Audit evidence uploaded", "detail": "Internal audit team attached evidence for Q2 compliance checkpoint", "status": "info", "time": "1 hr ago" },
+    { "id": 4, "title": "Risk review escalated", "detail": "High-priority risk associated with third-party access requires review", "status": "warning", "time": "3 hr ago" }
+  ],
+  "quickActions": [
+    "Create request",
+    "Review approvals",
+    "Schedule audit",
+    "Add vendor"
+  ],
+  "announcements": [
+    { "id": 1, "title": "Maintenance window", "message": "Platform maintenance scheduled for Sunday 02:00 UTC." },
+    { "id": 2, "title": "Policy update", "message": "Updated approval delegation policy goes live next week." }
+  ],
+  "upcomingTasks": [
+    { "id": 1, "title": "Review Q2 compliance checklist", "due": "Today 4:00 PM", "priority": "High" },
+    { "id": 2, "title": "Sign vendor renewal package", "due": "Tomorrow 11:30 AM", "priority": "Medium" },
+    { "id": 3, "title": "Approve risk remediation plan", "due": "Friday 1:00 PM", "priority": "High" }
+  ]
+}

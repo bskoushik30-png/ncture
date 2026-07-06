@@ -1,0 +1,62 @@
+[
+  {
+    "id": "V-2001",
+    "name": "Nexa Hardware",
+    "category": "Technology",
+    "status": "Active",
+    "riskScore": 18,
+    "contact": "Priyanka Shah",
+    "email": "priyanka@nexahardware.com",
+    "phone": "+1 212 555 0142",
+    "documents": ["W-9", "ISO 27001", "MSA"],
+    "details": "Primary hardware supplier for end-user devices and peripherals."
+  },
+  {
+    "id": "V-2002",
+    "name": "ShieldCloud",
+    "category": "Security",
+    "status": "Under Review",
+    "riskScore": 34,
+    "contact": "Marcus Lee",
+    "email": "marcus@shieldcloud.io",
+    "phone": "+1 646 555 0119",
+    "documents": ["SOC 2", "Insurance", "DPA"],
+    "details": "Cloud security monitoring and incident response partner."
+  },
+  {
+    "id": "V-2003",
+    "name": "UrbanWorks",
+    "category": "Facilities",
+    "status": "Inactive",
+    "riskScore": 62,
+    "contact": "Alisha Roy",
+    "email": "alisha@urbanworks.co",
+    "phone": "+1 415 555 0190",
+    "documents": ["Insurance", "Tax Clearance"],
+    "details": "Office furniture, ergonomics, and facilities services vendor."
+  },
+  {
+    "id": "V-2004",
+    "name": "LexBridge",
+    "category": "Professional Services",
+    "status": "Active",
+    "riskScore": 22,
+    "contact": "Daniel Cooper",
+    "email": "daniel@lexbridge.com",
+    "phone": "+1 718 555 0138",
+    "documents": ["Engagement Letter", "COI", "NDA"],
+    "details": "External legal advisory and contract review firm."
+  },
+  {
+    "id": "V-2005",
+    "name": "InsightPulse",
+    "category": "Software",
+    "status": "Pending",
+    "riskScore": 41,
+    "contact": "Maya Fernandez",
+    "email": "maya@insightpulse.ai",
+    "phone": "+1 303 555 0155",
+    "documents": ["Security Questionnaire", "SaaS Terms"],
+    "details": "Marketing analytics and attribution platform."
+  }
+]
